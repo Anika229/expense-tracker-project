@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="wrapper" style="width: 600px;">
+        <h2>Expense Tracker</h2>
+        <p id="welcomeMsg"></p>
+
+        <form id="expenseForm">
+            <div class="input-group">
+                <input type="number" id="amount" required>
+                <label>Amount (₹)</label>
+            </div>
+
+            <div class="input-group">
+                <input type="text" id="category" required>
+                <label>Category</label>
+            </div>
+
+            <div class="input-group">
+                <input type="date" id="date" required>
+                <label>Date</label>
+            </div>
+
+            <div class="input-group">
+                <input type="text" id="note" required>
+                <label>Note</label>
+            </div>
+
+            <button type="submit" class="btn">Add Expense</button>
+        </form>
+
+        <h3>Total Spent: ₹<span id="total">0</span></h3>
+
+        <ul id="expenseList"></ul>
+
+        <hr>
+
+        <button onclick="window.location.href='analytics.html'" class="btn" style="background:#2b6ef6;">
+            View Analytics 📊
+        </button>
+
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

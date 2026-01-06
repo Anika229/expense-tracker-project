@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Analytics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="wrapper" style="width:600px;">
+        <h2>Analytics Dashboard</h2>
+
+        <button onclick="window.location.href='dashboard.html'" class="btn" style="margin-bottom:20px;">
+            ⬅ Back to Dashboard
+        </button>
+
+        <!-- CATEGORY CHART -->
+        <div class="chart-container">
+            <h3>Category Breakdown</h3>
+            <canvas id="categoryChart"></canvas>
+        </div>
+
+        <!-- MONTH CHART -->
+        <div class="chart-container">
+            <h3>Monthly Spending</h3>
+            <canvas id="monthChart"></canvas>
+        </div>
+    </div>
+
+    <!-- Load Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Load analytics logic -->
+    <script src="analytics.js"></script>
+
+</body>
+</html>

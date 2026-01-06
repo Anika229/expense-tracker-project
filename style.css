@@ -1,0 +1,134 @@
+/* ====== GLOBAL STYLES ====== */
+body {
+    margin: 0;
+    background: #f3f7ff;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 40px;
+    min-height: 100vh;
+}
+
+/* MAIN CARD */
+.wrapper {
+    width: 400px;
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    transition: 0.4s;
+}
+
+/* ====== LOGIN / REGISTER FORM ====== */
+.form-box {
+    transition: 0.4s;
+}
+
+.hidden {
+    display: none;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+/* FORM INPUT STYLING */
+.input-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-group input {
+    width: 100%;
+    border: none;
+    border-bottom: 2px solid #d0d4e4;
+    padding: 10px 5px;
+    font-size: 16px;
+    outline: none;
+    background: transparent;
+}
+
+.input-group label {
+    position: absolute;
+    top: 10px;
+    left: 5px;
+    color: #999;
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus ~ label,
+.input-group input:valid ~ label {
+    top: -12px;
+    font-size: 12px;
+    color: #4a63e7;
+}
+
+/* BUTTONS */
+.btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #4a63e7;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #324ad7;
+}
+
+.switch {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.switch a {
+    color: #4a63e7;
+    text-decoration: none;
+}
+
+.msg {
+    margin-top: 10px;
+    text-align: center;
+    color: red;
+    font-size: 14px;
+}
+
+/* ====== EXPENSE LIST (Dashboard) ====== */
+
+#expenseList {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 15px;
+}
+
+#expenseList li {
+    background: #f7f9ff;
+    padding: 10px;
+    border-left: 4px solid #4a63e7;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+/* ====== ANALYTICS CHART STYLES ====== */
+
+.chart-container {
+    width: 100%;
+    max-width: 320px;     /* keeps charts small and neat */
+    margin: 20px auto;
+    padding: 10px;
+    text-align: center;
+}
+
+.chart-container canvas {
+    width: 100% !important;
+    height: 200px !important;
+    display: block;
+}

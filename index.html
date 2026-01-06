@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login / Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="wrapper">
+
+        <div class="form-box login" id="loginBox">
+            <h2>Login</h2>
+            <form id="loginForm">
+                <div class="input-group">
+                    <input type="email" id="loginEmail" required>
+                    <label>Email</label>
+                </div>
+
+                <div class="input-group">
+                    <input type="password" id="loginPass" required>
+                    <label>Password</label>
+                </div>
+
+                <button type="submit" class="btn">Login</button>
+                <p class="switch">Don’t have an account? 
+                    <a href="#" id="toRegister">Register</a>
+                </p>
+                <p id="loginMsg" class="msg"></p>
+            </form>
+        </div>
+
+        <div class="form-box register hidden" id="registerBox">
+            <h2>Register</h2>
+            <form id="registerForm">
+                
+                <div class="input-group">
+                    <input type="text" id="regName" required>
+                    <label>Full Name</label>
+                </div>
+
+                <div class="input-group">
+                    <input type="email" id="regEmail" required>
+                    <label>Email</label>
+                </div>
+
+                <div class="input-group">
+                    <input type="password" id="regPass" required minlength="6">
+                    <label>Password</label>
+                </div>
+
+                <div class="input-group">
+                    <input type="password" id="regPass2" required>
+                    <label>Confirm Password</label>
+                </div>
+
+                <button type="submit" class="btn">Register</button>
+                <p class="switch">Already have an account?
+                    <a href="#" id="toLogin">Login</a>
+                </p>
+
+                <p id="regMsg" class="msg"></p>
+            </form>
+        </div>
+
+    </div>
+
+    <!-- Keep only this one -->
+    <script src="app.js"></script>
+</body>
+</html>
